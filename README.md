@@ -19,6 +19,7 @@ Currently focused on **Go**, **event-driven distributed systems**, and **AI Engi
 
 ### Featured Open-Source Projects
 
+- **[personal_assistant](https://github.com/dazevich/personal_assistant)** — Architecture & engineering overview of an AI team assistant in Telegram (Go, PostgreSQL + `pgvector`, MCP, Vikunja, OpenTelemetry).
 - **[go-llm-budget](https://github.com/dazevich/go-llm-budget)** — Two-phase atomic token budget reservation (`reserve → settle / uncertain / release`) and sliding-window RPM governor for production LLM workloads with multi-scope quotas and fail-closed enforcement.
 - **[go-mcp-ssh](https://github.com/dazevich/go-mcp-ssh)** — Zero-dependency, security-first Model Context Protocol (MCP) Go client over `stdio` and hardened `ssh_stdio` (`StrictHostKeyChecking=yes`, RBAC, canonical argument hashing, pre-flight JSON Schema validation).
 - **[go-hybrid-rag](https://github.com/dazevich/go-hybrid-rag)** — Single-database hybrid RAG engine on PostgreSQL + `pgvector` combining AST/heading-aware chunking, GIN FTS, exact code symbol lookup, Reciprocal Rank Fusion (RRF), and graceful lexical degradation.
